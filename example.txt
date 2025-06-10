@@ -1,0 +1,6 @@
+This is from file name : example.txt.
+
+This is example text 1.
+This is example text 2.
+This is example text 3.
+This is example text 4.
